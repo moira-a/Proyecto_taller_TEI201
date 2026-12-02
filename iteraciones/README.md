@@ -33,3 +33,21 @@ La versión final integra:
 - Estructura diseñada en 3D.
 
 Las fotografías y videos del funcionamiento del prototipo se encuentran en la carpeta `pruebas`.
+
+
+## Iteración 4: Incorporación de celda de carga y clasificación por peso
+
+Se incorporó una celda de carga con módulo HX711 al prototipo para medir la masa de los residuos depositados.
+
+Se añadieron indicadores luminosos diferenciados por categoría:
+
+- Rojo: metal.
+- Verde: vidrio.
+- Amarillo: plástico.
+- Azul: basura general.
+
+Se implementó una plataforma de madera de 99,5 g y un procedimiento de tara automática para descontar su masa.
+
+El software fue modificado para priorizar la detección inductiva de metal y, cuando no se detecta metal, realizar una clasificación experimental mediante rangos de peso.
+
+Se realizaron pruebas de calibración y clasificación con botellas vacías de plástico y vidrio. La integración completa continúa en revisión debido a una falla reciente en la detección de metal.
