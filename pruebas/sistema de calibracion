@@ -1,0 +1,44 @@
+# Pruebas del sistema de clasificación
+
+## 1. Objetivo
+
+Evaluar el funcionamiento del sistema de detección inductiva y clasificación experimental de envases vacíos mediante medición de masa.
+
+## 2. Calibración de la celda de carga
+
+Se incorporó una celda de carga conectada al Arduino UNO mediante un módulo HX711.
+
+Se utilizó una masa de referencia de 391,4 g y se ajustó el factor de calibración hasta obtener una lectura aproximada de 391,1 g.
+
+**Factor actual:** -410.64
+
+Se incorporó una plataforma de madera de 99,5 g, cuyo peso se descuenta mediante una tara automática al iniciar el programa.
+
+## 3. Mediciones de envases
+
+| Material de prueba | Masa del envase vacío | Clasificación esperada |
+|---|---:|---|
+| Botella plástica | 26 g | Plástico — LED amarillo |
+| Botella de vidrio | 182 g | Vidrio — LED verde |
+
+## 4. Rangos experimentales
+
+| Masa registrada | Resultado |
+|---|---|
+| Menos de 1,5 g | Sin objeto |
+| Desde 1,5 hasta menos de 15 g | Basura general |
+| Desde 15 hasta menos de 100 g | Plástico |
+| Desde 100 g | Vidrio |
+
+## 5. Resultados y estado
+
+- Los cinco LEDs fueron probados individualmente y respondieron correctamente.
+- La balanza consiguió medir los objetos de prueba después de corregir el signo del factor de calibración.
+- Se comprobó la activación del LED correspondiente en las pruebas de clasificación por peso.
+- La detección de aluminio requiere una nueva revisión, porque dejó de responder durante las últimas pruebas.
+
+## 6. Limitaciones
+
+La identificación de vidrio, plástico y basura general se basa exclusivamente en rangos experimentales de masa.
+
+Este método no garantiza la identificación del material de cualquier envase. La detección inductiva tampoco permite distinguir exclusivamente aluminio de otros metales.
